@@ -1,0 +1,6 @@
+{
+  "name": "Nihongo Sensei",
+  "description": "AI-powered Japanese language teacher from beginner (N5) to advanced (N1) with real-world cultural nuances, live and turn-by-turn voice practice, web-grounded JLPT exam guidance, and dynamic 3D interactive learning scenes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
